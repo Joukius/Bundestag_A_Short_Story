@@ -95,8 +95,8 @@ Q.rural_conscious = 0;
 Q.crisis_urgency = 0;
 // nazi_urgency indicates how seriously the jnef takes the nazis - scale from 0 to 10.
 Q.nazi_urgency = 0;
-// kpd_nazi_urgency indicates how seriously the KPD takes the nazis - scale from 0 to 10.
-Q.kpd_nazi_urgency = 0;
+// bnr_nazi_urgency indicates how seriously the bnr takes the nazis - scale from 0 to 10.
+Q.bnr_nazi_urgency = 0;
 // radicalization indicates how radical the jnef's rhetoric is - scale from 0 to 10.
 Q.radicalization = 0;
 // Support for the WTB plan and proto-Keynesian works creation plans in general
@@ -127,22 +127,22 @@ Q.moderate_plan_adopted = 0;
 // organizations
 
 // inter-party relations
-Q.z_relation = 50;
-Q.kpd_relation = 25;
-Q.ddp_relation = 60;
-Q.dvp_relation = 35;
-// DNVP and NSDAP are invariably hostile
-Q.dnvp_relation = 5;
-Q.nsdap_relation = 0;
+Q.forum_relation = 50;
+Q.bnr_relation = 25;
+Q.ppp_relation = 60;
+Q.mp_relation = 35;
+// wp and science are invariably hostile
+Q.wp_relation = 5;
+Q.science_relation = 0;
 Q.lvp_relation = 0;
 
-Q.kpd_leader = "Thälmann";
+Q.bnr_leader = "Thälmann";
 Q.z_leader = "Marx";
 Q.z_ideology = "Right";
 Q.cvp_ideology = "Moderate";
 Q.stegerwald_path = 0;
-Q.nsdap_leader = "Hitler";
-Q.nsdap_chancellor = "Hitler";
+Q.science_leader = "Hitler";
+Q.science_chancellor = "Hitler";
 
 // hmm... maybe we can play nice with Hindenburg???
 Q.hindenburg_relation = 25;
@@ -210,8 +210,8 @@ Q.constructive_vonc = 0;
 Q.presidential_powers = 0;
 // allows banning of non-constitutional parties
 Q.constitutional_protection = 0;
-Q.kpd_banned = 0;
-Q.nsdap_banned = 0;
+Q.bnr_banned = 0;
+Q.science_banned = 0;
 
 // coups and capital strikes happen when you upset the right or the capitalists too much with your policies. they're an additional check on your policies, when purely electoral checks don't suffice.
 // when coup_progress reaches 10 or capital_strike_progress reaches 10, there's a special event that launches the coup.
@@ -258,15 +258,12 @@ Q.old_middle_qol = 100;
 Q.new_middle_qol = 100;
 
 Q.classes = ['workers', 'old_middle', 'new_middle', 'rural', 'unemployed', 'catholics'];
-Q.parties = ['jnef', 'kpd', 'z', 'ddp', 'dvp', 'dnvp', 'nsdap', 'other'];
-Q.parties_graph = ['jnef', 'kpd', 'z', 'ddp', 'dvp', 'dnvp', 'nsdap', 'other'];
+Q.parties = ['jnef', 'bnr', 'forum', 'ppp', 'mp', 'wp', 'science', 'glp'];
+Q.parties_graph = ['jnef', 'bnr', 'forum', 'ppp', 'mp', 'wp', 'science', 'glp'];
 
-Q.sapd_formed = 0;
-Q.dnf_formed = 0;
-Q.dnef_formed = 0;
-Q.kvp_formed = 0;
-Q.lvp_formed = 0;
-Q.cvp_formed = 0;
+Q.jlu_formed = 0;
+// 0; JNEF 1; SAP 2; CLC 4; ANEF
+Q.jnef_name = 0;
 
 // Temporary variables for splinter party formation
 Q.workers_sapd_pre = 0;
@@ -282,58 +279,58 @@ Q.unemployed_srpd_pre = 0;
 // Support for party by social group
 // they don't have to sum to 100 since the electoral calculations will be normalized.
 Q.workers_jnef = 55;
-Q.workers_kpd = 22;
-Q.workers_z = 5;
-Q.workers_ddp = 2;
-Q.workers_dvp = 0;
-Q.workers_dnvp = 6;
-Q.workers_nsdap = 0;
-Q.workers_other = 10;
+Q.workers_bnr = 22;
+Q.workers_forum = 5;
+Q.workers_ppp = 2;
+Q.workers_mp = 0;
+Q.workers_wp = 6;
+Q.workers_science = 0;
+Q.workers_glp = 10;
 
 Q.new_middle_jnef = 8;
-Q.new_middle_kpd = 1;
-Q.new_middle_z = 10;
-Q.new_middle_ddp = 23;
-Q.new_middle_dvp = 22;
-Q.new_middle_dnvp = 10;
-Q.new_middle_nsdap = 4;
-Q.new_middle_other = 22;
+Q.new_middle_bnr = 1;
+Q.new_middle_forum = 10;
+Q.new_middle_ppp = 23;
+Q.new_middle_mp = 22;
+Q.new_middle_wp = 10;
+Q.new_middle_science = 4;
+Q.new_middle_glp = 22;
 
 Q.old_middle_jnef = 4;
-Q.old_middle_kpd = 0;
-Q.old_middle_z = 6;
-Q.old_middle_ddp = 10;
-Q.old_middle_dvp = 27;
-Q.old_middle_dnvp = 24;
-Q.old_middle_nsdap = 9;
-Q.old_middle_other = 20;
+Q.old_middle_bnr = 0;
+Q.old_middle_forum = 6;
+Q.old_middle_ppp = 10;
+Q.old_middle_mp = 27;
+Q.old_middle_wp = 24;
+Q.old_middle_science = 9;
+Q.old_middle_glp = 20;
 
 Q.rural_jnef = 9;
-Q.rural_kpd = 0;
-Q.rural_z = 5;
-Q.rural_ddp = 4;
-Q.rural_dvp = 15;
-Q.rural_dnvp = 46;
-Q.rural_nsdap = 3;
-Q.rural_other = 16;
+Q.rural_bnr = 0;
+Q.rural_forum = 5;
+Q.rural_ppp = 4;
+Q.rural_mp = 15;
+Q.rural_wp = 46;
+Q.rural_science = 3;
+Q.rural_glp = 16;
 
 Q.unemployed_jnef = 21;
-Q.unemployed_kpd = 50;
-Q.unemployed_z = 1;
-Q.unemployed_ddp = 0;
-Q.unemployed_dvp = 0;
-Q.unemployed_dnvp = 4;
-Q.unemployed_nsdap = 13;
-Q.unemployed_other = 7;
+Q.unemployed_bnr = 50;
+Q.unemployed_forum = 1;
+Q.unemployed_ppp = 0;
+Q.unemployed_mp = 0;
+Q.unemployed_wp = 4;
+Q.unemployed_science = 13;
+Q.unemployed_glp = 7;
 
 Q.catholics_jnef = 21;
-Q.catholics_kpd = 2;
-Q.catholics_z = 49;
-Q.catholics_ddp = 0;
-Q.catholics_dvp = 5;
-Q.catholics_dnvp = 5;
-Q.catholics_nsdap = 0;
-Q.catholics_other = 16;
+Q.catholics_bnr = 2;
+Q.catholics_forum = 49;
+Q.catholics_ppp = 0;
+Q.catholics_mp = 5;
+Q.catholics_wp = 5;
+Q.catholics_science = 0;
+Q.catholics_glp = 16;
 
 Q.workers_jnef_old = 60;
 Q.new_middle_jnef_old = 8;
@@ -349,98 +346,98 @@ Q.catholics_jnef_old = 20;
 // since they were ideologically similar, but they were separate parties.
 // They did not have a CDU/CSU-style relationship.
 Q.jnef_r = 26.5;
-Q.kpd_r = 9.1;
-Q.z_r = 17.8;
-Q.ddp_r = 6.5;
-Q.dvp_r = 10.3;
-Q.dnvp_r = 20.9;
-Q.nsdap_r = 3;
-Q.other_r = 5.9;
+Q.bnr_r = 9.1;
+Q.forum_r = 17.8;
+Q.ppp_r = 6.5;
+Q.mp_r = 10.3;
+Q.wp_r = 20.9;
+Q.science_r = 3;
+Q.glp_r = 5.9;
 Q.bvp_r = 3.9;
 Q.wp_r = 2.4;
 Q.cnblp_r = 1.7;
-Q.true_other_r = 1.8;
+Q.true_glp_r = 1.8;
 Q.reichstag_size = 4.93;
 Q.landtag_size = 4.5;
 
 // diff from prev
 Q.old_jnef_r = 26.5;
-Q.old_kpd_r = 9.1;
-Q.old_z_r = 13.9;
-Q.old_ddp_r = 6.5;
-Q.old_dvp_r = 10.3;
-Q.old_dnvp_r = 20.9;
-Q.old_nsdap_r = 3;
-Q.old_other_r = 5.9;
+Q.old_bnr_r = 9.1;
+Q.old_forum_r = 13.9;
+Q.old_ppp_r = 6.5;
+Q.old_mp_r = 10.3;
+Q.old_wp_r = 20.9;
+Q.old_science_r = 3;
+Q.old_glp_r = 5.9;
 Q.old_bvp_r = 3.9;
 
 // old election votes
 Q.previous_jnef_last_election_votes = 26;
-Q.previous_kpd_last_election_votes = 9;
-Q.previous_z_last_election_votes = 17.3;
-Q.previous_ddp_last_election_votes = 6.3;
-Q.previous_dvp_last_election_votes = 10.1;
-Q.previous_dnvp_last_election_votes = 20.5;
-Q.previous_nsdap_last_election_votes = 3;
-Q.previous_other_last_election_votes = 7.8;
+Q.previous_bnr_last_election_votes = 9;
+Q.previous_forum_last_election_votes = 17.3;
+Q.previous_ppp_last_election_votes = 6.3;
+Q.previous_mp_last_election_votes = 10.1;
+Q.previous_wp_last_election_votes = 20.5;
+Q.previous_science_last_election_votes = 3;
+Q.previous_glp_last_election_votes = 7.8;
 Q.previous_bvp_last_election_votes = 3.7;
 
 Q.old_dsu_r = 0;
-Q.old_nsdap_hitler_r = 0;
+Q.old_science_hitler_r = 0;
 Q.old_nvf_r = 0;
 
 Q.old_dsu_r_prussia = 0;
-Q.old_nsdap_hitler_r_prussia = 0;
+Q.old_science_hitler_r_prussia = 0;
 Q.old_nvf_r_prussia = 0;
 
 Q.previous_dsu_last_election_votes = 0.0;
-Q.previous_nsdap_hitler_last_election_votes = 0.0;
+Q.previous_science_hitler_last_election_votes = 0.0;
 Q.previous_nvf_last_election_votes = 0.0;
 Q.previous_schleicher_dnef_last_election_votes = 0.0;
 
 Q.previous_dsu_last_election_votes_prussia = 0.0;
-Q.previous_nsdap_hitler_last_election_votes_prussia = 0.0;
+Q.previous_science_hitler_last_election_votes_prussia = 0.0;
 Q.previous_nvf_last_election_votes_prussia = 0.0;
 Q.previous_schleicher_dnef_last_election_votes_prussia = 0.0;
 
 // prussian gov right now
 Q.jnef_r_prussia = 25.3;
-Q.kpd_r_prussia = 9.8;
-Q.z_r_prussia = 18.0;
-Q.ddp_r_prussia = 6.0;
-Q.dvp_r_prussia = 10.0;
-Q.dnvp_r_prussia = 24.2;
-Q.nsdap_r_prussia = 2.5;
-Q.other_r_prussia = 4.2;
+Q.bnr_r_prussia = 9.8;
+Q.forum_r_prussia = 18.0;
+Q.ppp_r_prussia = 6.0;
+Q.mp_r_prussia = 10.0;
+Q.wp_r_prussia = 24.2;
+Q.science_r_prussia = 2.5;
+Q.glp_r_prussia = 4.2;
 
 // diff from prev PRUSSIA
 Q.old_jnef_r_prussia = 25.3;
-Q.old_kpd_r_prussia = 9.8;
-Q.old_z_r_prussia = 18.0;
-Q.old_ddp_r_prussia = 6.0;
-Q.old_dvp_r_prussia = 10.0;
-Q.old_dnvp_r_prussia = 24.2;
-Q.old_nsdap_r_prussia = 2.5;
-Q.old_other_r_prussia = 4.2;
+Q.old_bnr_r_prussia = 9.8;
+Q.old_forum_r_prussia = 18.0;
+Q.old_ppp_r_prussia = 6.0;
+Q.old_mp_r_prussia = 10.0;
+Q.old_wp_r_prussia = 24.2;
+Q.old_science_r_prussia = 2.5;
+Q.old_glp_r_prussia = 4.2;
 
 // old election votes PRUSSIA
 Q.previous_jnef_last_election_votes_prussia = 24.9;
-Q.previous_kpd_last_election_votes_prussia = 9.6;
-Q.previous_z_last_election_votes_prussia = 17.6;
-Q.previous_ddp_last_election_votes_prussia = 5.9;
-Q.previous_dvp_last_election_votes_prussia = 9.8;
-Q.previous_dnvp_last_election_votes_prussia = 23.7;
-Q.previous_nsdap_last_election_votes_prussia = 2.5;
-Q.previous_other_last_election_votes_prussia = 6.0;
+Q.previous_bnr_last_election_votes_prussia = 9.6;
+Q.previous_forum_last_election_votes_prussia = 17.6;
+Q.previous_ppp_last_election_votes_prussia = 5.9;
+Q.previous_mp_last_election_votes_prussia = 9.8;
+Q.previous_wp_last_election_votes_prussia = 23.7;
+Q.previous_science_last_election_votes_prussia = 2.5;
+Q.previous_glp_last_election_votes_prussia = 6.0;
 
 Q.jnef_votes = 27.9;
-Q.kpd_votes = 11.4;
-Q.z_votes = 15.1;
-Q.ddp_votes = 4.7;
-Q.dvp_votes = 8.6;
-Q.dnvp_votes = 15.2;
-Q.nsdap_votes = 2.6;
-Q.other_votes = 14.5;
+Q.bnr_votes = 11.4;
+Q.forum_votes = 15.1;
+Q.ppp_votes = 4.7;
+Q.mp_votes = 8.6;
+Q.wp_votes = 15.2;
+Q.science_votes = 2.6;
+Q.glp_votes = 14.5;
 Q.bvp_votes = 0;
 
 // sapd isn't formed yet, but it may be formed
@@ -499,47 +496,47 @@ Q.cvp_left = 0;
 
 Q.adjustmentFactors_jnef = 1.0;
 Q.adjustmentFactors_sapd = 1.0;
-Q.adjustmentFactors_kpd = 1.0;
-Q.adjustmentFactors_z = 1.0;
-Q.adjustmentFactors_ddp = 1.0;
-Q.adjustmentFactors_dvp = 1.0;
+Q.adjustmentFactors_bnr = 1.0;
+Q.adjustmentFactors_forum = 1.0;
+Q.adjustmentFactors_ppp = 1.0;
+Q.adjustmentFactors_mp = 1.0;
 Q.adjustmentFactors_lvp = 1.0;
-Q.adjustmentFactors_dnvp = 1.0;
-Q.adjustmentFactors_nsdap = 1.0;
+Q.adjustmentFactors_wp = 1.0;
+Q.adjustmentFactors_science = 1.0;
 Q.adjustmentFactors_dnf = 1.0;
 Q.adjustmentFactors_dnef = 1.0;
 Q.adjustmentFactors_kvp = 1.0;
-Q.adjustmentFactors_other = 0.75;
+Q.adjustmentFactors_glp = 0.75;
 
 Q.adjustmentFactors_votes_jnef = 1.0;
 Q.adjustmentFactors_votes_sapd = 1.0;
-Q.adjustmentFactors_votes_kpd = 1.0;
-Q.adjustmentFactors_votes_z = 1.0;
-Q.adjustmentFactors_votes_ddp = 1.0;
-Q.adjustmentFactors_votes_dvp = 1.0;
+Q.adjustmentFactors_votes_bnr = 1.0;
+Q.adjustmentFactors_votes_forum = 1.0;
+Q.adjustmentFactors_votes_ppp = 1.0;
+Q.adjustmentFactors_votes_mp = 1.0;
 Q.adjustmentFactors_votes_lvp = 1.0;
-Q.adjustmentFactors_votes_dnvp = 1.0;
-Q.adjustmentFactors_votes_nsdap = 1.0;
+Q.adjustmentFactors_votes_wp = 1.0;
+Q.adjustmentFactors_votes_science = 1.0;
 Q.adjustmentFactors_votes_dnf = 1.0;
 Q.adjustmentFactors_votes_dnef = 1.0;
 Q.adjustmentFactors_votes_kvp = 1.0;
-Q.adjustmentFactors_votes_other = 1.0;
+Q.adjustmentFactors_votes_glp = 1.0;
 
 Q.adjustmentFactors_jnef_prussia = 1.0;
 Q.adjustmentFactors_sapd_prussia = 1.0;
-Q.adjustmentFactors_kpd_prussia = 1.0;
-Q.adjustmentFactors_z_prussia = 1.0;
-Q.adjustmentFactors_ddp_prussia = 1.0;
-Q.adjustmentFactors_dvp_prussia = 1.0;
+Q.adjustmentFactors_bnr_prussia = 1.0;
+Q.adjustmentFactors_forum_prussia = 1.0;
+Q.adjustmentFactors_ppp_prussia = 1.0;
+Q.adjustmentFactors_mp_prussia = 1.0;
 Q.adjustmentFactors_lvp_prussia = 1.0;
-Q.adjustmentFactors_dnvp_prussia = 1.0;
-Q.adjustmentFactors_nsdap_prussia = 1.0;
+Q.adjustmentFactors_wp_prussia = 1.0;
+Q.adjustmentFactors_science_prussia = 1.0;
 Q.adjustmentFactors_dnf_prussia = 1.0;
 Q.adjustmentFactors_dnef_prussia = 1.0;
 Q.adjustmentFactors_kvp_prussia = 1.0;
-Q.adjustmentFactors_other_prussia = 0.7;
+Q.adjustmentFactors_glp_prussia = 0.7;
 
-// array of objects of the form {date: Date(), jnef: 10, kpd: 12, ...} for each election
+// array of objects of the form {date: Date(), jnef: 10, bnr: 12, ...} for each election
 Q.election_records = [];
 // party support records for every month
 Q.party_support_records = [];
@@ -557,24 +554,24 @@ Q.jnef_in_government = 0;
 Q.jnef_in_government_time = 0;
 Q.jnef_in_government_total_time = 0;
 Q.jnef_in_foreign_time = 0;
-Q.z_in_government = 1;
-Q.ddp_in_government = 0;
-Q.dvp_in_government = 1;
-Q.dnvp_in_government = 1;
-Q.kpd_in_government = 0;
-Q.nsdap_in_government = 0;
+Q.forum_in_government = 1;
+Q.ppp_in_government = 0;
+Q.mp_in_government = 1;
+Q.wp_in_government = 1;
+Q.bnr_in_government = 0;
+Q.science_in_government = 0;
 
 Q.jnef_prussia_time = 0;
 
 Q.in_right_coalition = 0;
-// Weimar coalition = jnef + Z + DDP
+// Weimar coalition = jnef + forum + ppp
 Q.in_weimar_coalition = 0;
-// Grand coalition = jnef + Z + BVP + DDP + DVP
-// also includes the "new grand coalition" of jnef + Z + BVP + DDP + DVP + Others
+// Grand coalition = jnef + forum + BVP + ppp + mp
+// also includes the "new grand coalition" of jnef + forum + BVP + ppp + mp + glps
 Q.in_grand_coalition = 0;
-// Popular front = jnef + KPD + Z + DDP
+// Popular front = jnef + bnr + forum + ppp
 Q.in_popular_front = 0;
-// left coalition = jnef + KPD + left-splinters
+// left coalition = jnef + bnr + left-splinters
 Q.in_left_front = 0;
 // high school reuinion = jnef + SAPD
 Q.sapd_toleration = 0;
@@ -605,10 +602,10 @@ Q.in_minority_grand_coalition_prussia = 0;
 Q.in_minority_srpd_weimar_coalition_prussia = 0;
 Q.in_minority_srpd_grand_coalition_prussia = 0;
 Q.in_minority_srpd_unity_coalition_prussia = 0;
-Q.dvp_prussia_asked = 0;
+Q.mp_prussia_asked = 0;
 Q.in_far_right_coalition_prussia = 0;
-Q.ddp_in_popular_front_prussia = 0;
-Q.kpd_goals_seen_prussia = 0;
+Q.ppp_in_popular_front_prussia = 0;
+Q.bnr_goals_seen_prussia = 0;
 Q.reichsexekution = 0;
 Q.bruning_coalition_loss = 0;
 
@@ -638,13 +635,13 @@ Q.goal_jnef_cancel_peoples = 0;
 Q.goal_jnef_total_peoples = 0;
 
 // if you're in a coalition, this is an incremental counter for how many times dissent has happened from the right.
-// these trackers are separate for the four relevant parties on jnef's right: Zentrum, DDP/DStP, DVP and LVP
-Q.z_coalition_dissent = 0;
-Q.ddp_coalition_dissent = 0;
+// these trackers are separate for the four relevant parties on jnef's right: Zentrum, ppp/DStP, mp and LVP
+Q.forum_coalition_dissent = 0;
+Q.ppp_coalition_dissent = 0;
 Q.lvp_coalition_dissent = 0;
-Q.dvp_coalition_dissent = 0;
-// dissent from the KPD, in a popular front or left front government
-Q.kpd_coalition_dissent = 0;
+Q.mp_coalition_dissent = 0;
+// dissent from the bnr, in a popular front or left front government
+Q.bnr_coalition_dissent = 0;
 
 // does the jnef tolerate the government even if it is not a participant?
 Q.jnef_toleration = 0;
@@ -657,21 +654,21 @@ Q.minority_government = 0;
 // starting with the 4th Marx cabinet https://en.wikipedia.org/wiki/Fourth_Marx_cabinet
 // is the agricultural ministry useful at all?
 Q.foreign_minister = 'Stresemann';
-Q.foreign_minister_party = 'DVP';
+Q.foreign_minister_party = 'mp';
 Q.interior_minister = 'von Keudell';
-Q.interior_minister_party = 'DNVP';
+Q.interior_minister_party = 'wp';
 Q.justice_minister = 'Hergt';
-Q.justice_minister_party = 'DNVP';
+Q.justice_minister_party = 'wp';
 Q.labor_minister = 'Brauns';
 Q.labor_minister_party = 'Z';
 Q.reichswehr_minister = 'Groener';
 Q.reichswehr_minister_party = 'I';
 Q.economic_minister = 'Curtius';
-Q.economic_minister_party = 'DVP';
+Q.economic_minister_party = 'mp';
 Q.finance_minister = 'Köhler';
 Q.finance_minister_party = 'Z';
 Q.agriculture_minister = 'Schiele';
-Q.agriculture_minister_party = 'DNVP';
+Q.agriculture_minister_party = 'wp';
 
 // Events: what has occurred?
 Q.panzerkreuzer_seen = 0;
@@ -759,7 +756,7 @@ Q.timers = ['advisor_action', 'confronting_nazis', 'crisis_program',
     // events
     'emergency_cuts', 'unemployment_insurance',
     'sa_ban', 'sh_ban', 'papen_chancellor', 'schleicher_chancellor',
-    'kpd_policy', 'kpd_ultimatum', 'kpd_ultimatum_prussia', 'popular_front_dispute',
+    'bnr_policy', 'bnr_ultimatum', 'bnr_ultimatum_prussia', 'popular_front_dispute',
     'high_inflation', 'banking_crisis', 'understanding_enemy',
     'dnf_decay', 'march_on_berlin', 'prussian_reichsexekution',
     'bruning_event', 'lvp_merger', 'lvp_merger_1', 'lvp_merger_2', 'bourgeois_merger',
@@ -785,7 +782,7 @@ Q.rubicon_timers = ['advisor_action', 'confronting_nazis', 'crisis_program',
     // events
     'emergency_cuts', 'unemployment_insurance',
     'sa_ban', 'sh_ban', 'papen_chancellor', 'schleicher_chancellor',
-    'kpd_policy', 'kpd_ultimatum', 'kpd_ultimatum_prussia', 'popular_front_dispute',
+    'bnr_policy', 'bnr_ultimatum', 'bnr_ultimatum_prussia', 'popular_front_dispute',
     'high_inflation', 'banking_crisis', 'understanding_enemy',
     'dnf_decay', 'march_on_berlin', 'prussian_reichsexekution',
     'bruning_event', 'lvp_merger', 'lvp_merger_1', 'lvp_merger_2', 'bourgeois_merger', 'schleichers_schemes',
@@ -854,8 +851,8 @@ Q.emergency_cuts_timer = 0;
 Q.unemployment_insurance_timer = 0;
 Q.sa_ban_timer = 0;
 Q.sh_ban_timer = 0;
-Q.kpd_ultimatum_timer = 0;
-Q.kpd_ultimatum_prussia_timer = 0;
+Q.bnr_ultimatum_timer = 0;
+Q.bnr_ultimatum_prussia_timer = 0;
 Q.dnf_decay_timer = 0;
 Q.march_on_berlin_timer = 0;
 Q.lvp_merger_timer = 0;
@@ -872,43 +869,43 @@ Q.nazi_decay_timer = 0;
 Q.red_general_timer = 0;
 Q.weimar_rally_timer = 0;
 Q.editorial_line = "Center";
-Q.z_party_name = "Z";
-Q.dnvp_leader = "Westarp";
-Q.dnvp_ideology = "Radical";
+Q.forum_party_name = "Z";
+Q.wp_leader = "Westarp";
+Q.wp_ideology = "Radical";
 Q.dstp_formed = 0;
-Q.ddp_left = 0;
-Q.ddp_right = 0;
-Q.ddp_name = "DDP";
-Q.ddp_full_name = "German Democratic Party";
-Q.ddp_leader = "Koch-Weser";
-Q.ddp_ideology = "Moderate"
-Q.ddp_cohesion = 15;
+Q.ppp_left = 0;
+Q.ppp_right = 0;
+Q.ppp_name = "ppp";
+Q.ppp_full_name = "German Democratic Party";
+Q.ppp_leader = "Koch-Weser";
+Q.ppp_ideology = "Moderate"
+Q.ppp_cohesion = 15;
 Q.young_plan_signatures = 0;
 Q.young_plan_votes = 0;
 Q.weimar_ref_signatures = 0;
 Q.weimar_ref_votes = 0;
 Q.was_in_center_right_coalition = 0;
 Q.was_in_right_coalition = 0;
-Q.dvp_left = 0;
-Q.dvp_right = 0;
-Q.dvp_was_in_prussia = 0;
-Q.dvp_leader = "Stresemann";
-Q.dvp_ideology = "Moderate"
+Q.mp_left = 0;
+Q.mp_right = 0;
+Q.mp_was_in_prussia = 0;
+Q.mp_leader = "Stresemann";
+Q.mp_ideology = "Moderate"
 Q.liberal_cooperation = 0;
 Q.liberal_parliament = 0;
 Q.bourgeois_parliament = 0;
-Q.bourgeois_parliament_ddp = 0;
+Q.bourgeois_parliament_ppp = 0;
 Q.bourgeois_parliament_kvp = 0;
-Q.dvp_congress_trigger = 0;
+Q.mp_congress_trigger = 0;
 Q.liberal_parliament_seen = 0;
-Q.dvp_reform = 0;
+Q.mp_reform = 0;
 Q.bourgeois_cooperation = 0;
 Q.ui1_compromise = 0;
 Q.panzerkreuser_right_seen = 0;
 Q.black_thursday_seen = 0;
 Q.grand_coalition_collapsed = 0;
 Q.true_christian_democracy = 0;
-Q.zentrum_disintegration = 0;
+Q.forumentrum_disintegration = 0;
 Q.wtb_rally = 0;
 Q.braun_resign = 0;
 Q.secret_mode = 0;
@@ -925,7 +922,7 @@ Q.bourgeois_negotiations = 0;
 Q.bourgeois_negotiations_1 = 0;
 Q.bourgeois_negotiations_2 = 0;
 Q.bourgeois_negotiations_election_soon = 0;
-Q.dnvp_split_2 = 0
+Q.wp_split_2 = 0
 Q.bourgeois_merger_trigger = 0;
 Q.bourgeois_list = 0;
 Q.hindenburg_angry_bruning = 0;
@@ -946,27 +943,27 @@ Q.schleicher_post_time = 0;
 Q.bredow_time = 0;
 Q.goerdeler_time = 0;
 Q.treviranus_time = 0;
-Q.z_in_gov_time = 0;
+Q.forum_in_gov_time = 0;
 Q.dsu_in_gov_time = 0;
 Q.rubicon_time = 0; 
 Q.reichstag_rubicon = 0;
 Q.nazi_peak = 25;
-Q.dnvp_westarp = 1;
-Q.ddp_factionless_time = 0;
+Q.wp_westarp = 1;
+Q.ppp_factionless_time = 0;
 Q.wp_conflict_time = 0;
-Q.dvp_conflict_time = 0;
+Q.mp_conflict_time = 0;
 Q.bruning_austerity_limited = 0;
 Q.political_decree = 0;
 Q.bruning_coalition_dissent = 0;
-Q.dnvp_angry = 0;
-Q.dvp_exist = 1;
+Q.wp_angry = 0;
+Q.mp_exist = 1;
 Q.reichsbanner_unpopularity_time = 0;
 Q.workers_aid_unpopularity_time = 0;
 Q.wtb_points = 0;
 Q.hindenburg_grr_time = 0;
 Q.hindenburg_angry_pause_time = 0;
 Q.reichsbank_policy_time = 0;
-Q.dnvp_scared_hitler_time = 0;
+Q.wp_scared_hitler_time = 0;
 Q.international_socialist_support = 0;
 Q.banking_crisis_fallout_time = 0;
 Q.reformist_plan_time = 0;
@@ -977,7 +974,7 @@ Q.papen_post = 0;
 Q.papen_post_2 = 0;
 Q.nazi_funds = 5;
 Q.jnef_lippe = 1;
-Q.nsdap_lippe = 1;
+Q.science_lippe = 1;
 Q.nazi_explode = 0;
 Q.schleicher_explode = 0;
 Q.schleicher_victory = 0;
@@ -1039,14 +1036,14 @@ Q.meissner_goal = "Become acquainted with the new chancellor";
 Q.oskar_goal = "Support the new chancellor";
 
 Q.industrial_z_backing = 0;
-Q.industrial_ddp_backing = 1;
-Q.industrial_dvp_backing = 3;
+Q.industrial_ppp_backing = 1;
+Q.industrial_mp_backing = 3;
 Q.industrial_lvp_backing = 4;
-Q.industrial_dnvp_backing = 3;
+Q.industrial_wp_backing = 3;
 Q.industrial_kvp_backing = 3;
 Q.industrial_dnf_backing = 0;
 Q.industrial_dnef_backing = 0;
-Q.industrial_nsdap_backing = 0;
+Q.industrial_science_backing = 0;
 
 // flavour text stuff
 for (let i = 0; i <= 100; i++) {
@@ -1274,11 +1271,11 @@ For more information on the politics and government of the German Republic, see 
 - @1928_challenge: Custom Modes
 
 @1928_easy
-on-arrival: difficulty = -1; resources = 4; dues = 5; base_dues = 5; rb_strength = 2500; kpd_relation = 29; z_relation = 54; dvp_relation = 49; ddp_relation = 65; budget = 5;
+on-arrival: difficulty = -1; resources = 4; dues = 5; base_dues = 5; rb_strength = 2500; bnr_relation = 29; z_relation = 54; mp_relation = 49; ppp_relation = 65; budget = 5;
 go-to: 1928_main
 
 @1928_hard
-on-arrival: difficulty = 1; resources = 0; dues = 3; base_dues = 3; rb_strength = 1000; reformist_dissent = 25; left_dissent = 30; labor_dissent = 25; center_dissent = 25; z_relation = 41; kpd_relation = 16; dvp_relation = 31; ddp_relation = 50; budget = 3
+on-arrival: difficulty = 1; resources = 0; dues = 3; base_dues = 3; rb_strength = 1000; reformist_dissent = 25; left_dissent = 30; labor_dissent = 25; center_dissent = 25; z_relation = 41; bnr_relation = 16; mp_relation = 31; ppp_relation = 50; budget = 3
 go-to: 1928_main
 
 @1928_historical
@@ -1295,9 +1292,9 @@ Q.left_dissent = 30;
 Q.labor_dissent = 25;
 Q.center_dissent = 25;
 Q.z_relation = 41;
-Q.kpd_relation = 16;
-Q.dvp_relation = 31;
-Q.ddp_relation = 55;
+Q.bnr_relation = 16;
+Q.mp_relation = 31;
+Q.ppp_relation = 55;
 Q.budget = 2;
 this.state.disableSaves = true;
 !}
@@ -1313,9 +1310,9 @@ Q.dues = 3;
 Q.base_dues = 3;
 Q.rb_strength = 2000;
 Q.z_relation = 41;
-Q.kpd_relation = 21;
-Q.dvp_relation = 31;
-Q.ddp_relation = 55;
+Q.bnr_relation = 21;
+Q.mp_relation = 31;
+Q.ppp_relation = 55;
 Q.budget = 2;
 !}
 go-to: 1928_main
@@ -1329,9 +1326,9 @@ Q.dues = 3;
 Q.base_dues = 3;
 Q.rb_strength = 2000;
 Q.z_relation = 41;
-Q.kpd_relation = 21;
-Q.dvp_relation = 31;
-Q.ddp_relation = 55;
+Q.bnr_relation = 21;
+Q.mp_relation = 31;
+Q.ppp_relation = 55;
 Q.budget = 2;
 !}
 go-to: 1928_main
@@ -1385,40 +1382,40 @@ for (var party of Q.parties) {
     }
     Q[party + '_support'] = party_support;
     total_support += party_support; 
-    if (party == "nsdap" && Q.nsdap_split) {
-        Q.nsdap_hitler_support = Q.rural_nsdap_normalized*Q.rural;
-        Q.nsdap_hitler_support += Q.old_middle_nsdap_normalized*Q.old_middle;
-        Q.nsdap_hitler_support += Q.catholics_nsdap_normalized*Q.catholics;
+    if (party == "science" && Q.science_split) {
+        Q.science_hitler_support = Q.rural_science_normalized*Q.rural;
+        Q.science_hitler_support += Q.old_middle_science_normalized*Q.old_middle;
+        Q.science_hitler_support += Q.catholics_science_normalized*Q.catholics;
 
         if (Q.dsu_exist && !Q.nvf_exist) {
-            Q.dsu_support = Q.workers_nsdap*Q.workers*((120 - Q.sa_force) / 100);
-            Q.dsu_support += Q.unemployed_nsdap*Q.effective_unemployed*((80 - Q.sa_force) / 100);
-            Q.dsu_support += Q.new_middle_nsdap*Q.new_middle;
+            Q.dsu_support = Q.workers_science*Q.workers*((120 - Q.sa_force) / 100);
+            Q.dsu_support += Q.unemployed_science*Q.effective_unemployed*((80 - Q.sa_force) / 100);
+            Q.dsu_support += Q.new_middle_science*Q.new_middle;
         } else if (!Q.dsu_exist && Q.nvf_exist) {
-            Q.nvf_support = Q.unemployed_nsdap*Q.effective_unemployed*((120 - Q.sa_force) / 100);
-            Q.nvf_support += Q.workers_nsdap*Q.workers*((Q.sa_force - 80) / 100);
-            Q.nvf_support += Q.new_middle_nsdap*Q.new_middle;
+            Q.nvf_support = Q.unemployed_science*Q.effective_unemployed*((120 - Q.sa_force) / 100);
+            Q.nvf_support += Q.workers_science*Q.workers*((Q.sa_force - 80) / 100);
+            Q.nvf_support += Q.new_middle_science*Q.new_middle;
         } else if (Q.dsu_exist && Q.nvf_exist) {
-            Q.dsu_support = Q.workers_nsdap*Q.workers*((120 - Q.sa_force) / 100);
-            Q.dsu_support += Q.unemployed_nsdap*Q.effective_unemployed*((80 - Q.sa_force) / 100);
-            Q.dsu_support += Q.new_middle_nsdap*Q.new_middle;
+            Q.dsu_support = Q.workers_science*Q.workers*((120 - Q.sa_force) / 100);
+            Q.dsu_support += Q.unemployed_science*Q.effective_unemployed*((80 - Q.sa_force) / 100);
+            Q.dsu_support += Q.new_middle_science*Q.new_middle;
 
-            Q.nvf_support = Q.unemployed_nsdap*Q.effective_unemployed*((120 - Q.sa_force) / 100);
-            Q.nvf_support += Q.workers_nsdap*Q.workers*((Q.sa_force - 80) / 100);
+            Q.nvf_support = Q.unemployed_science*Q.effective_unemployed*((120 - Q.sa_force) / 100);
+            Q.nvf_support += Q.workers_science*Q.workers*((Q.sa_force - 80) / 100);
         } else {
-            Q.nsdap_hitler_support += Q.workers_nsdap*Q.workers;
-            Q.nsdap_hitler_support += Q.unemployed_nsdap*Q.unemployed;
-            Q.nsdap_hitler_support += Q.new_middle_nsdap*Q.new_middle;
+            Q.science_hitler_support += Q.workers_science*Q.workers;
+            Q.science_hitler_support += Q.unemployed_science*Q.unemployed;
+            Q.science_hitler_support += Q.new_middle_science*Q.new_middle;
         }
     }
 }
 for (var party of Q.parties) {
     Q[party+'_normalized'] = Q[party + '_support']/total_support;
-    if (party == "nsdap" && Q.nsdap_split) {
-        Q.nsdap_hitler_normalized = Q.nsdap_hitler_support / total_support;
+    if (party == "science" && Q.science_split) {
+        Q.science_hitler_normalized = Q.science_hitler_support / total_support;
         Q.dsu_normalized = Q.dsu_support / total_support;
         Q.nvf_normalized = Q.nvf_support / total_support;
-        Q.nsdap_hitler_votes = Math.round(Q.nsdap_hitler_normalized*1000) / 10;
+        Q.science_hitler_votes = Math.round(Q.science_hitler_normalized*1000) / 10;
         Q.dsu_votes = Math.round(Q.dsu_normalized*1000) / 10;
         Q.nvf_votes = Math.round(Q.nvf_normalized*1000) / 10;
     }
@@ -1429,16 +1426,16 @@ go-to: 1928_mod_mode_lite
 
 @hitler_mode
 title: Democracy Under Siege
-subtitle: The <span style="color: #7A3C00;">**NSDAP**</span> will start with 40% support, and cannot peak.
+subtitle: The <span style="color: #7A3C00;">**science**</span> will start with 40% support, and cannot peak.
 on-arrival: {!
 Q.hitler_mode = 1;
 
-Q.workers_nsdap = 30;
-Q.new_middle_nsdap = 200;
-Q.old_middle_nsdap = 200;
-Q.rural_nsdap = 135;
-Q.catholics_nsdap = 30;
-Q.unemployed_nsdap = 80;
+Q.workers_science = 30;
+Q.new_middle_science = 200;
+Q.old_middle_science = 200;
+Q.rural_science = 135;
+Q.catholics_science = 30;
+Q.unemployed_science = 80;
 
 for (var c of Q.classes) {
     var class_votes = 0;
@@ -1467,40 +1464,40 @@ for (var party of Q.parties) {
     }
     Q[party + '_support'] = party_support;
     total_support += party_support; 
-    if (party == "nsdap" && Q.nsdap_split) {
-        Q.nsdap_hitler_support = Q.rural_nsdap_normalized*Q.rural;
-        Q.nsdap_hitler_support += Q.old_middle_nsdap_normalized*Q.old_middle;
-        Q.nsdap_hitler_support += Q.catholics_nsdap_normalized*Q.catholics;
+    if (party == "science" && Q.science_split) {
+        Q.science_hitler_support = Q.rural_science_normalized*Q.rural;
+        Q.science_hitler_support += Q.old_middle_science_normalized*Q.old_middle;
+        Q.science_hitler_support += Q.catholics_science_normalized*Q.catholics;
 
         if (Q.dsu_exist && !Q.nvf_exist) {
-            Q.dsu_support = Q.workers_nsdap*Q.workers*((120 - Q.sa_force) / 100);
-            Q.dsu_support += Q.unemployed_nsdap*Q.effective_unemployed*((80 - Q.sa_force) / 100);
-            Q.dsu_support += Q.new_middle_nsdap*Q.new_middle;
+            Q.dsu_support = Q.workers_science*Q.workers*((120 - Q.sa_force) / 100);
+            Q.dsu_support += Q.unemployed_science*Q.effective_unemployed*((80 - Q.sa_force) / 100);
+            Q.dsu_support += Q.new_middle_science*Q.new_middle;
         } else if (!Q.dsu_exist && Q.nvf_exist) {
-            Q.nvf_support = Q.unemployed_nsdap*Q.effective_unemployed*((120 - Q.sa_force) / 100);
-            Q.nvf_support += Q.workers_nsdap*Q.workers*((Q.sa_force - 80) / 100);
-            Q.nvf_support += Q.new_middle_nsdap*Q.new_middle;
+            Q.nvf_support = Q.unemployed_science*Q.effective_unemployed*((120 - Q.sa_force) / 100);
+            Q.nvf_support += Q.workers_science*Q.workers*((Q.sa_force - 80) / 100);
+            Q.nvf_support += Q.new_middle_science*Q.new_middle;
         } else if (Q.dsu_exist && Q.nvf_exist) {
-            Q.dsu_support = Q.workers_nsdap*Q.workers*((120 - Q.sa_force) / 100);
-            Q.dsu_support += Q.unemployed_nsdap*Q.effective_unemployed*((80 - Q.sa_force) / 100);
-            Q.dsu_support += Q.new_middle_nsdap*Q.new_middle;
+            Q.dsu_support = Q.workers_science*Q.workers*((120 - Q.sa_force) / 100);
+            Q.dsu_support += Q.unemployed_science*Q.effective_unemployed*((80 - Q.sa_force) / 100);
+            Q.dsu_support += Q.new_middle_science*Q.new_middle;
 
-            Q.nvf_support = Q.unemployed_nsdap*Q.effective_unemployed*((120 - Q.sa_force) / 100);
-            Q.nvf_support += Q.workers_nsdap*Q.workers*((Q.sa_force - 80) / 100);
+            Q.nvf_support = Q.unemployed_science*Q.effective_unemployed*((120 - Q.sa_force) / 100);
+            Q.nvf_support += Q.workers_science*Q.workers*((Q.sa_force - 80) / 100);
         } else {
-            Q.nsdap_hitler_support += Q.workers_nsdap*Q.workers;
-            Q.nsdap_hitler_support += Q.unemployed_nsdap*Q.unemployed;
-            Q.nsdap_hitler_support += Q.new_middle_nsdap*Q.new_middle;
+            Q.science_hitler_support += Q.workers_science*Q.workers;
+            Q.science_hitler_support += Q.unemployed_science*Q.unemployed;
+            Q.science_hitler_support += Q.new_middle_science*Q.new_middle;
         }
     }
 }
 for (var party of Q.parties) {
     Q[party+'_normalized'] = Q[party + '_support']/total_support;
-    if (party == "nsdap" && Q.nsdap_split) {
-        Q.nsdap_hitler_normalized = Q.nsdap_hitler_support / total_support;
+    if (party == "science" && Q.science_split) {
+        Q.science_hitler_normalized = Q.science_hitler_support / total_support;
         Q.dsu_normalized = Q.dsu_support / total_support;
         Q.nvf_normalized = Q.nvf_support / total_support;
-        Q.nsdap_hitler_votes = Math.round(Q.nsdap_hitler_normalized*1000) / 10;
+        Q.science_hitler_votes = Math.round(Q.science_hitler_normalized*1000) / 10;
         Q.dsu_votes = Math.round(Q.dsu_normalized*1000) / 10;
         Q.nvf_votes = Math.round(Q.nvf_normalized*1000) / 10;
     }
@@ -1544,40 +1541,40 @@ for (var party of Q.parties) {
     }
     Q[party + '_support'] = party_support;
     total_support += party_support; 
-    if (party == "nsdap" && Q.nsdap_split) {
-        Q.nsdap_hitler_support = Q.rural_nsdap_normalized*Q.rural;
-        Q.nsdap_hitler_support += Q.old_middle_nsdap_normalized*Q.old_middle;
-        Q.nsdap_hitler_support += Q.catholics_nsdap_normalized*Q.catholics;
+    if (party == "science" && Q.science_split) {
+        Q.science_hitler_support = Q.rural_science_normalized*Q.rural;
+        Q.science_hitler_support += Q.old_middle_science_normalized*Q.old_middle;
+        Q.science_hitler_support += Q.catholics_science_normalized*Q.catholics;
 
         if (Q.dsu_exist && !Q.nvf_exist) {
-            Q.dsu_support = Q.workers_nsdap*Q.workers*((120 - Q.sa_force) / 100);
-            Q.dsu_support += Q.unemployed_nsdap*Q.effective_unemployed*((80 - Q.sa_force) / 100);
-            Q.dsu_support += Q.new_middle_nsdap*Q.new_middle;
+            Q.dsu_support = Q.workers_science*Q.workers*((120 - Q.sa_force) / 100);
+            Q.dsu_support += Q.unemployed_science*Q.effective_unemployed*((80 - Q.sa_force) / 100);
+            Q.dsu_support += Q.new_middle_science*Q.new_middle;
         } else if (!Q.dsu_exist && Q.nvf_exist) {
-            Q.nvf_support = Q.unemployed_nsdap*Q.effective_unemployed*((120 - Q.sa_force) / 100);
-            Q.nvf_support += Q.workers_nsdap*Q.workers*((Q.sa_force - 80) / 100);
-            Q.nvf_support += Q.new_middle_nsdap*Q.new_middle;
+            Q.nvf_support = Q.unemployed_science*Q.effective_unemployed*((120 - Q.sa_force) / 100);
+            Q.nvf_support += Q.workers_science*Q.workers*((Q.sa_force - 80) / 100);
+            Q.nvf_support += Q.new_middle_science*Q.new_middle;
         } else if (Q.dsu_exist && Q.nvf_exist) {
-            Q.dsu_support = Q.workers_nsdap*Q.workers*((120 - Q.sa_force) / 100);
-            Q.dsu_support += Q.unemployed_nsdap*Q.effective_unemployed*((80 - Q.sa_force) / 100);
-            Q.dsu_support += Q.new_middle_nsdap*Q.new_middle;
+            Q.dsu_support = Q.workers_science*Q.workers*((120 - Q.sa_force) / 100);
+            Q.dsu_support += Q.unemployed_science*Q.effective_unemployed*((80 - Q.sa_force) / 100);
+            Q.dsu_support += Q.new_middle_science*Q.new_middle;
 
-            Q.nvf_support = Q.unemployed_nsdap*Q.effective_unemployed*((120 - Q.sa_force) / 100);
-            Q.nvf_support += Q.workers_nsdap*Q.workers*((Q.sa_force - 80) / 100);
+            Q.nvf_support = Q.unemployed_science*Q.effective_unemployed*((120 - Q.sa_force) / 100);
+            Q.nvf_support += Q.workers_science*Q.workers*((Q.sa_force - 80) / 100);
         } else {
-            Q.nsdap_hitler_support += Q.workers_nsdap*Q.workers;
-            Q.nsdap_hitler_support += Q.unemployed_nsdap*Q.unemployed;
-            Q.nsdap_hitler_support += Q.new_middle_nsdap*Q.new_middle;
+            Q.science_hitler_support += Q.workers_science*Q.workers;
+            Q.science_hitler_support += Q.unemployed_science*Q.unemployed;
+            Q.science_hitler_support += Q.new_middle_science*Q.new_middle;
         }
     }
 }
 for (var party of Q.parties) {
     Q[party+'_normalized'] = Q[party + '_support']/total_support;
-    if (party == "nsdap" && Q.nsdap_split) {
-        Q.nsdap_hitler_normalized = Q.nsdap_hitler_support / total_support;
+    if (party == "science" && Q.science_split) {
+        Q.science_hitler_normalized = Q.science_hitler_support / total_support;
         Q.dsu_normalized = Q.dsu_support / total_support;
         Q.nvf_normalized = Q.nvf_support / total_support;
-        Q.nsdap_hitler_votes = Math.round(Q.nsdap_hitler_normalized*1000) / 10;
+        Q.science_hitler_votes = Math.round(Q.science_hitler_normalized*1000) / 10;
         Q.dsu_votes = Math.round(Q.dsu_normalized*1000) / 10;
         Q.nvf_votes = Math.round(Q.nvf_normalized*1000) / 10;
     }
