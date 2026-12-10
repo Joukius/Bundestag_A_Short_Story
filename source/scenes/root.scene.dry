@@ -127,18 +127,18 @@ Q.moderate_plan_adopted = 0;
 // organizations
 
 // inter-party relations
-Q.forum_relation = 50;
-Q.bnr_relation = 25;
+Q.forum_relation = 35;
+Q.bnr_relation = 0;
 Q.ppp_relation = 60;
-Q.mp_relation = 35;
+Q.mp_relation = 45;
 // wp and science are invariably hostile
-Q.wp_relation = 5;
-Q.science_relation = 0;
+Q.wp_relation = 20;
+Q.science_relation = 5;
 Q.lvp_relation = 0;
 
 Q.bnr_leader = "Thälmann";
-Q.z_leader = "Marx";
-Q.z_ideology = "Right";
+Q.forum_leader = "Marx";
+Q.forum_ideology = "Right";
 Q.cvp_ideology = "Moderate";
 Q.stegerwald_path = 0;
 Q.science_leader = "Hitler";
